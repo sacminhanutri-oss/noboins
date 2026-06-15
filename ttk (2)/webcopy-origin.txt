@@ -1,0 +1,108 @@
+Uri: https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap
+File Name: C:\Downloaded Web Sites\resgatee44.netlify.app\css2
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf
+File Name: C:\Downloaded Web Sites\resgatee44.netlify.app\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf
+File Name: C:\Downloaded Web Sites\resgatee44.netlify.app\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf
+File Name: C:\Downloaded Web Sites\resgatee44.netlify.app\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf
+File Name: C:\Downloaded Web Sites\resgatee44.netlify.app\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf
+Content Type: font/ttf
+
+Uri: https://resgatee44.netlify.app/
+File Name: C:\Downloaded Web Sites\resgatee44.netlify.app\index.htm
+Content Type: text/html
+
+Uri: https://resgatee44.netlify.app/css/style.css
+File Name: C:\Downloaded Web Sites\resgatee44.netlify.app\css\style.css
+Content Type: text/css
+
+Uri: https://resgatee44.netlify.app/images/bacen.png
+File Name: C:\Downloaded Web Sites\resgatee44.netlify.app\images\bacen.png
+Content Type: image/png
+
+Uri: https://resgatee44.netlify.app/images/fi-bs-check.svg
+File Name: C:\Downloaded Web Sites\resgatee44.netlify.app\images\fi-bs-check.svg
+Content Type: image/svg+xml
+
+Uri: https://resgatee44.netlify.app/images/fi-rs-credit-card.png
+File Name: C:\Downloaded Web Sites\resgatee44.netlify.app\images\fi-rs-credit-card.png
+Content Type: image/png
+
+Uri: https://resgatee44.netlify.app/images/flor.png
+File Name: C:\Downloaded Web Sites\resgatee44.netlify.app\images\flor.png
+Content Type: image/png
+
+Uri: https://resgatee44.netlify.app/images/gol.png
+File Name: C:\Downloaded Web Sites\resgatee44.netlify.app\images\gol.png
+Content Type: image/png
+
+Uri: https://resgatee44.netlify.app/images/gov-br.webp
+File Name: C:\Downloaded Web Sites\resgatee44.netlify.app\images\gov-br.webp
+Content Type: image/webp
+
+Uri: https://resgatee44.netlify.app/images/logotiktok.png
+File Name: C:\Downloaded Web Sites\resgatee44.netlify.app\images\logotiktok.png
+Content Type: image/png
+
+Uri: https://resgatee44.netlify.app/images/p-assista.svg
+File Name: C:\Downloaded Web Sites\resgatee44.netlify.app\images\p-assista.svg
+Content Type: image/svg+xml
+
+Uri: https://resgatee44.netlify.app/images/p-dia.svg
+File Name: C:\Downloaded Web Sites\resgatee44.netlify.app\images\p-dia.svg
+Content Type: image/svg+xml
+
+Uri: https://resgatee44.netlify.app/images/p-saldo-maior.png
+File Name: C:\Downloaded Web Sites\resgatee44.netlify.app\images\p-saldo-maior.png
+Content Type: image/png
+
+Uri: https://resgatee44.netlify.app/images/p-saldo.svg
+File Name: C:\Downloaded Web Sites\resgatee44.netlify.app\images\p-saldo.svg
+Content Type: image/svg+xml
+
+Uri: https://resgatee44.netlify.app/images/parabens-img.png
+File Name: C:\Downloaded Web Sites\resgatee44.netlify.app\images\parabens-img.png
+Content Type: image/png
+
+Uri: https://resgatee44.netlify.app/images/pix-logo.svg
+File Name: C:\Downloaded Web Sites\resgatee44.netlify.app\images\pix-logo.svg
+Content Type: image/svg+xml
+
+Uri: https://resgatee44.netlify.app/images/pix-solo.svg
+File Name: C:\Downloaded Web Sites\resgatee44.netlify.app\images\pix-solo.svg
+Content Type: image/svg+xml
+
+Uri: https://resgatee44.netlify.app/images/receitafederal.png
+File Name: C:\Downloaded Web Sites\resgatee44.netlify.app\images\receitafederal.png
+Content Type: image/png
+
+Uri: https://resgatee44.netlify.app/js/main.js
+File Name: C:\Downloaded Web Sites\resgatee44.netlify.app\js\main.js
+Content Type: application/javascript
+
+Uri: https://resgatee44.netlify.app/js/tracking.js
+File Name: C:\Downloaded Web Sites\resgatee44.netlify.app\js\tracking.js
+Content Type: application/javascript
+
+Uri: https://resgatee44.netlify.app/pixel.js.php
+File Name: C:\Downloaded Web Sites\resgatee44.netlify.app\pixel.js.php
+Content Type: application/x-php
+
+Uri: https://resgatee44.netlify.app/tracking.js.php
+File Name: C:\Downloaded Web Sites\resgatee44.netlify.app\tracking.js.php
+Content Type: application/x-php
+
+Uri: https://www.clarity.ms/tag/vya811vfr6
+File Name: C:\Downloaded Web Sites\resgatee44.netlify.app\tag\vya811vfr6
+Content Type: application/x-javascript
+
